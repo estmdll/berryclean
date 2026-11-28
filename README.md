@@ -19,6 +19,9 @@ Download the latest release from the **[Releases](../../releases/latest)** page:
 - **RAM & Tray Monitor** — Working-set & standby-list memory maintenance with zero background UI CPU when minimized or hidden to tray.
 - **One-Click GitHub Updates** — Automatic background update notifications with SHA-256 verification & single-click in-app installation.
 
+- <img width="1920" height="1074" alt="image" src="https://github.com/user-attachments/assets/6fd99938-1823-417a-9e6d-126488e61cc0" />
+
+
 ## License
 
 Copyright (C) 2026 Beepu. All rights reserved. See [`LICENSE`](./LICENSE) & [`NOTICE`](./NOTICE) for details.
