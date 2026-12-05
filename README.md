@@ -1,27 +1,66 @@
 # berryclean
 
-Fast, lightweight Windows 10 & 11 system cleaner, deep uninstaller, startup manager, context menu editor, services optimizer & privacy utility.
+berryclean is a Windows 10 & 11 app for cleaning temp files & caches, uninstalling programs, & checking startup entries & Explorer shell extensions. It also looks for leftovers left behind by uninstallers.
+
+There is a dry run. You can review the files & registry keys before anything is deleted. Removed files can go to the Recycle Bin so you can undo a mistake.
 
 ## Download
 
-Download the latest release from the **[Releases](../../releases/latest)** page:
+Download the latest release from the [Releases](https://github.com/estmdll/berryclean/releases/latest) page.
 
-- **`berryclean-setup.exe`** — Standard Windows installer (recommended)
-- **`berryclean.exe`** — Standalone portable executable (no installation required)
+- `berryclean-setup.exe` — the standard installer. This is the one to use normally.
+- `berryclean.exe` — a portable build that runs without installation.
 
-## Highlights
+## Cleaning
 
-- **Cleaner & Duplicate Finder** — Cleans user & system temp folders, browser & app caches, GPU shader caches, Windows Update & CBS leftovers, crash dumps, space hogs & byte-verified duplicate files with Recycle Bin undo & dry-run support.
-- **BobaTreemap** — Interactive Hi-DPI storage treemap for visual disk inspection.
-- **Deep Uninstaller & Leftover Hunter** — Removes Win32 & Microsoft Store apps with quiet & batch modes, automatic installer fingerprinting, & deep leftover cleanup across folders, shortcuts, registry keys & scheduled tasks (with automatic `.reg` backups).
-- **Startup & Context Menu Managers** — Inspect & toggle startup programs & Explorer right-click shell extensions in milliseconds.
-- **Tweaks, Services & Privacy** — Curated desktop, performance & privacy tweaks, one-click manual background service optimization (with state backup & restore), Windows Update policy switcher, DNS preset switcher, Privacy Guard & PATH Doctor.
-- **RAM & Tray Monitor** — Working-set & standby-list memory maintenance with zero background UI CPU when minimized or hidden to tray.
-- **One-Click GitHub Updates** — Automatic background update notifications with SHA-256 verification & single-click in-app installation.
+It removes temp folders, browser & app caches, GPU shader caches, Windows Update leftovers, crash dumps, & other files it knows are safe to remove. It can also find duplicate files & check their contents before deleting them. The cleaner has a dry run & a Recycle Bin undo.
 
-- <img width="1920" height="1074" alt="image" src="https://github.com/user-attachments/assets/6fd99938-1823-417a-9e6d-126488e61cc0" />
+## Uninstalling
 
+It removes Win32 & Microsoft Store apps, including quiet & batch modes. After the app is gone, it looks for leftover folders, shortcuts, registry keys, & scheduled tasks & offers to remove them. It writes a .reg backup before changing the registry.
+
+## Startup & context menus
+
+It lists startup programs & Explorer shell extensions so you can turn off what you don't need.
+
+## Tweaks, services, & privacy
+
+There are curated desktop, performance, & privacy tweaks. The services feature optimizes background services & keeps a backup so you can restore the old state. You can also switch Windows Update policy, pick a DNS preset, use Privacy Guard, or run PATH Doctor.
+
+## Storage & monitoring
+
+BobaTreemap is a treemap view for seeing what is taking up space. The tray monitor tracks working set & standby list memory. It keeps working when the window is minimized or hidden to the tray.
+
+## Updates
+
+The app checks GitHub releases, verifies the SHA-256 hash, & can install the update from inside the app.
+
+## What it does not do
+
+It is not an antivirus & it does not scan for malware. It will not fix every Windows problem, & it cannot guarantee a specific amount of free space. Use the dry run to check before you commit.
+
+It is not code-signed, so Windows may show a SmartScreen or unknown-publisher warning. The app verifies the SHA-256 of downloads before installing, but a hash check is not a code signature.
+
+## Project site
+
+The marketing page is in [`site/`](./site). It deploys to GitHub Pages through [`.github/workflows/pages.yml`](./.github/workflows/pages.yml).
+
+## Releases & updates
+
+Updates are checked against the GitHub Releases API for `estmdll/berryclean` & downloaded from the GitHub Releases page. The in-app updater downloads the matching asset, computes its SHA-256, & refuses to install it if the hash does not match the release. `SHA256SUMS.txt` is attached to every release.
+
+This project is published without code signing. Windows may show a SmartScreen or "unknown publisher" warning; that is expected. Download only from the official GitHub releases page. SHA-256 protects the download from corruption & tampering in transit; it does not make the binary trusted by Windows.
+
+To verify a download on Windows:
+
+```bat
+certutil -hashfile berryclean-setup.exe SHA256
+certutil -hashfile berryclean.exe SHA256
+```
+
+Compare the output with `SHA256SUMS.txt` in the same release.
+The release script attaches `SHA256SUMS.txt` & records the SHA-256 of both binaries in the release notes.
 
 ## License
 
-Copyright (C) 2026 Beepu. All rights reserved. See [`LICENSE`](./LICENSE) & [`NOTICE`](./NOTICE) for details.
+Copyright (C) 2026 Beepu. All rights reserved. See [LICENSE](./LICENSE) & [NOTICE](./NOTICE).
