@@ -22,7 +22,7 @@ Grab the latest release from the [Releases](https://github.com/estmdll/berryclea
 - **Cleanup undo, as one session.** Recycled cleanups get tracked together, so undo puts the whole run back from the Recycle Bin instead of one screen at a time. Sessions stay in memory while the app is open; permanent deletes still can't be undone.
 - **It waits for the uninstaller.** After launching one, berryclean waits for it to finish before hunting for leftovers. Need out? Cancel the wait any time if an installer hangs or stays open.
 - **Scheduled task backups.** Before removing leftover scheduled tasks, berryclean exports their task XML, so leftover undo can rebuild them along with the recycled files & registry backups.
-- **New boba mascot.** Say goodbye to the boring little sleeping cup (no more Zzz). She's here now: a supercute, theme-matched boba showing up in the empty state, the titlebar pill & the tip card. When it's quiet she wanders around looking bored, gives you little heart eyes, then hops over next to Scan Drive with popping stars while the tapioca pearls shift around inside the cup. Please don't leave her waiting too long, or she'll take control of your PC.
+- **New boba mascot.** Say goodbye to the boring little sleeping cup (no more Zzz). she's here now: a supercute, theme-matched boba showing up in the empty state, the titlebar pill & the tip card. When it's quiet she wanders around looking bored, with popping little heart, then hops over next to Scan Drive with popping stars while the tapioca pearls shift around inside the cup. Don't leave her waiting too long, or it'll take control of your PC.
 
 ## Cleaning
 
@@ -48,11 +48,11 @@ BobaTreemap is a treemap view for seeing what's taking up space. The tray monito
 
 The app checks GitHub releases, verifies the SHA-256 hash & can install the update from inside the app. Updates come from the GitHub Releases page for `estmdll/berryclean`; the in-app updater downloads the matching asset, computes its SHA-256 & refuses to install it if the hash doesn't match the release. Every release ships a `SHA256SUMS.txt`.
 
-## What she doesn't do
+## What it doesn't do
 
-She's not an antivirus & doesn't scan for malware. She won't fix every Windows problem, & can't promise a specific amount of free space — use the dry run before you commit.
+It's not an antivirus & doesn't scan for malware. It won't fix every Windows problem, & can't promise a specific amount of free space — use the dry run before you commit.
 
-She isn't code-signed, so Windows may show a SmartScreen or "unknown publisher" warning. Downloads are hash-verified before installing, but a hash isn't a code signature.
+It's not code-signed, so Windows may show a SmartScreen or "unknown publisher" warning. Downloads are hash-verified before installing, but a hash isn't a code signature.
 
 Only download from the official GitHub releases page. SHA-256 protects the download from corruption & tampering in transit; it does not make the binary trusted by Windows.
 
@@ -75,4 +75,4 @@ Copyright (C) 2026 Beepu. All rights reserved. See [LICENSE](./LICENSE) & [NOTIC
 
 ---
 
-Made with 🧋 & a lot of patience by Beepu. If she looks like she's plotting, that's normal.
+Made with 🧋 & a lot of patience by Beepu. If it looks like it's plotting, that's normal.
