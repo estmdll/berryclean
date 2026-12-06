@@ -1,6 +1,5 @@
 # berryclean
 
-*A tiny drink with a big broom.* 🧋
 
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/268f30bd-488d-4794-81b7-a23cceffaf37" />
 
