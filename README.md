@@ -12,13 +12,20 @@ Download the latest release from the [Releases](https://github.com/estmdll/berry
 - `berryclean-setup.exe` — the standard installer. This is the one to use normally.
 - `berryclean.exe` — a portable build that runs without installation.
 
+## What changed in 0.1.2
+
+- **Cleanup session undo:** Recycled cleanups are tracked as a session, so undo can restore the whole run from the Recycle Bin instead of one screen at a time (sessions stay in memory while the app is open; permanent deletes cannot be undone).
+- **Wait before leftover scans:** After launching a program's uninstaller, berryclean waits for it to finish before hunting for leftovers. You can cancel the wait at any time if an installer hangs or stays open.
+- **Scheduled task backups:** Before removing leftover scheduled tasks, berryclean exports their task XML so leftover undo can recreate them along with Recycle Bin files & registry backups.
+- **New boba mascot:** Replaced the old sleeping cup (no more Zzz) with a new theme-matched boba across the empty state, titlebar pill & tip card. When idle it wanders around bored, looks at you with little hearts, then hops over next to Scan Drive with popping stars while the tapioca pearls shift inside the cup.
+
 ## Cleaning
 
 It removes temp folders, browser & app caches, GPU shader caches, Windows Update leftovers, crash dumps, & other files it knows are safe to remove. It can also find duplicate files & check their contents before deleting them. The cleaner has a dry run & a Recycle Bin undo.
 
 ## Uninstalling
 
-It removes Win32 & Microsoft Store apps, including quiet & batch modes. After the app is gone, it looks for leftover folders, shortcuts, registry keys, & scheduled tasks & offers to remove them. It writes a .reg backup before changing the registry.
+It removes Win32 & Microsoft Store apps, including quiet & batch modes. It waits for the uninstaller to finish before looking for leftovers. After the app is gone, it looks for leftover folders, shortcuts, registry keys & scheduled tasks & offers to remove them. It writes a .reg backup before changing the registry & backs up scheduled tasks before deleting them.
 
 ## Startup & context menus
 
