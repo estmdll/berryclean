@@ -1,65 +1,60 @@
 # berryclean
+
+*A tiny drink with a big broom.* 🧋
+
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/268f30bd-488d-4794-81b7-a23cceffaf37" />
 
 Allo!
 
-berryclean is a Windows 10 & 11 app for cleaning temp files & caches, uninstalling programs, & checking startup entries & Explorer shell extensions. It also looks for leftovers left behind by uninstallers.
+berryclean is a Windows 10 & 11 app for clearing temp files & caches, uninstalling programs, & checking startup entries & Explorer shell extensions. It also goes after the junk left behind by uninstallers.
 
-There is a dry run. You can review the files & registry keys before anything is deleted. Removed files can go to the Recycle Bin so you can undo a mistake.
+There's a dry run, so you can look over every file & registry key before anything gets deleted. Removed files can go to the Recycle Bin too, which means a mistake isn't the end of the world.
 
 ## Download
 
-Download the latest release from the [Releases](https://github.com/estmdll/berryclean/releases/latest) page.
+Grab the latest release from the [Releases](https://github.com/estmdll/berryclean/releases/latest) page.
 
-- `berryclean-setup.exe` — the standard installer. This is the one to use normally.
+- `berryclean-setup.exe` — the standard installer. Use this one normally.
 - `berryclean.exe` — a portable build that runs without installation.
 
-## What changed in 0.1.2
+## What's new in 0.1.2
 
-- **Cleanup session undo:** Recycled cleanups are tracked as a session, so undo can restore the whole run from the Recycle Bin instead of one screen at a time (sessions stay in memory while the app is open; permanent deletes cannot be undone).
-- **Wait before leftover scans:** After launching a program's uninstaller, berryclean waits for it to finish before hunting for leftovers. You can cancel the wait at any time if an installer hangs or stays open.
-- **Scheduled task backups:** Before removing leftover scheduled tasks, berryclean exports their task XML so leftover undo can recreate them along with Recycle Bin files & registry backups.
-- **New boba mascot:** Replaced the old boring looking simple notverycute sleeping cup (no more Zzz) with a new superverycute theme-matched boba across the empty state, titlebar pill & tip card. When idle it wanders around bored, looks at you with little hearts, then hops over next to Scan Drive with popping stars while the tapioca pearls shift inside the cup. **Don't make her wait too long, or she'll be taking control of your PC!**
+- **Cleanup undo, as one session.** Recycled cleanups get tracked together, so undo puts the whole run back from the Recycle Bin instead of one screen at a time. Sessions stay in memory while the app is open; permanent deletes still can't be undone.
+- **It waits for the uninstaller.** After launching one, berryclean waits for it to finish before hunting for leftovers. Need out? Cancel the wait any time if an installer hangs or stays open.
+- **Scheduled task backups.** Before removing leftover scheduled tasks, berryclean exports their task XML, so leftover undo can rebuild them along with the recycled files & registry backups.
+- **New boba mascot.** Say goodbye to the boring little sleeping cup (no more Zzz). She's here now: a supercute, theme-matched boba showing up in the empty state, the titlebar pill & the tip card. When it's quiet she wanders around looking bored, gives you little heart eyes, then hops over next to Scan Drive with popping stars while the tapioca pearls shift around inside the cup. Please don't leave her waiting too long, or she'll take control of your PC.
 
 ## Cleaning
 
-It removes temp folders, browser & app caches, GPU shader caches, Windows Update leftovers, crash dumps, & other files it knows are safe to remove. It can also find duplicate files & check their contents before deleting them. The cleaner has a dry run & a Recycle Bin undo.
+It clears out temp folders, browser & app caches, GPU shader caches, Windows Update leftovers, crash dumps & other files it knows are safe to remove. It can also spot duplicate files & check what's inside before deleting them. Dry run & Recycle Bin undo included.
 
 ## Uninstalling
 
-It removes Win32 & Microsoft Store apps, including quiet & batch modes. It waits for the uninstaller to finish before looking for leftovers. After the app is gone, it looks for leftover folders, shortcuts, registry keys & scheduled tasks & offers to remove them. It writes a .reg backup before changing the registry & backs up scheduled tasks before deleting them.
+It handles Win32 & Microsoft Store apps, quiet & batch modes included. It waits for the uninstaller to finish, then goes looking for leftover folders, shortcuts, registry keys & scheduled tasks & offers to remove them. It writes a .reg backup before touching the registry & backs up scheduled tasks before deleting them.
 
 ## Startup & context menus
 
-It lists startup programs & Explorer shell extensions so you can turn off what you don't need.
+See what's set to start with Windows & which Explorer shell extensions are hooked in, then turn off what you don't need.
 
 ## Tweaks, services, & privacy
 
-There are curated desktop, performance, & privacy tweaks. The services feature optimizes background services & keeps a backup so you can restore the old state. You can also switch Windows Update policy, pick a DNS preset, use Privacy Guard, or run PATH Doctor.
+Curated desktop, performance & privacy tweaks. Services tunes background services & keeps a backup so you can get the old state back. Switch Windows Update policy, pick a DNS preset, turn on Privacy Guard, or run PATH Doctor.
 
 ## Storage & monitoring
 
-BobaTreemap is a treemap view for seeing what is taking up space. The tray monitor tracks working set & standby list memory. It keeps working when the window is minimized or hidden to the tray.
+BobaTreemap is a treemap view for seeing what's taking up space. The tray monitor tracks working set & standby list memory & keeps working when the window's minimized or hidden in the tray.
 
-## Updates
+## Updating
 
-The app checks GitHub releases, verifies the SHA-256 hash, & can install the update from inside the app.
+The app checks GitHub releases, verifies the SHA-256 hash & can install the update from inside the app. Updates come from the GitHub Releases page for `estmdll/berryclean`; the in-app updater downloads the matching asset, computes its SHA-256 & refuses to install it if the hash doesn't match the release. Every release ships a `SHA256SUMS.txt`.
 
-## What it does not do
+## What she doesn't do
 
-It is not an antivirus & it does not scan for malware. It will not fix every Windows problem, & it cannot guarantee a specific amount of free space. Use the dry run to check before you commit.
+She's not an antivirus & doesn't scan for malware. She won't fix every Windows problem, & can't promise a specific amount of free space — use the dry run before you commit.
 
-It is not code-signed, so Windows may show a SmartScreen or unknown-publisher warning. The app verifies the SHA-256 of downloads before installing, but a hash check is not a code signature.
+She isn't code-signed, so Windows may show a SmartScreen or "unknown publisher" warning. Downloads are hash-verified before installing, but a hash isn't a code signature.
 
-## Project site
-
-The marketing page is in [`site/`](./site). It deploys to GitHub Pages through [`.github/workflows/pages.yml`](./.github/workflows/pages.yml).
-
-## Releases & updates
-
-Updates are checked against the GitHub Releases API for `estmdll/berryclean` & downloaded from the GitHub Releases page. The in-app updater downloads the matching asset, computes its SHA-256, & refuses to install it if the hash does not match the release. `SHA256SUMS.txt` is attached to every release.
-
-This project is published without code signing. Windows may show a SmartScreen or "unknown publisher" warning; that is expected. Download only from the official GitHub releases page. SHA-256 protects the download from corruption & tampering in transit; it does not make the binary trusted by Windows.
+Only download from the official GitHub releases page. SHA-256 protects the download from corruption & tampering in transit; it does not make the binary trusted by Windows.
 
 To verify a download on Windows:
 
@@ -68,9 +63,16 @@ certutil -hashfile berryclean-setup.exe SHA256
 certutil -hashfile berryclean.exe SHA256
 ```
 
-Compare the output with `SHA256SUMS.txt` in the same release.
-The release script attaches `SHA256SUMS.txt` & records the SHA-256 of both binaries in the release notes.
+Compare the output with `SHA256SUMS.txt` in the same release. The release script attaches that file & records both binaries' SHA-256 hashes in the release notes.
+
+## Project site
+
+The marketing page is in [`site/`](./site). It deploys to GitHub Pages through [`.github/workflows/pages.yml`](./.github/workflows/pages.yml).
 
 ## License
 
 Copyright (C) 2026 Beepu. All rights reserved. See [LICENSE](./LICENSE) & [NOTICE](./NOTICE).
+
+---
+
+Made with 🧋 & a lot of patience by Beepu. If she looks like she's plotting, that's normal.
