@@ -1,5 +1,7 @@
 # berryclean
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/b65e3bcc-1023-44c4-881b-767999227950" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/268f30bd-488d-4794-81b7-a23cceffaf37" />
+
+Allo!
 
 berryclean is a Windows 10 & 11 app for cleaning temp files & caches, uninstalling programs, & checking startup entries & Explorer shell extensions. It also looks for leftovers left behind by uninstallers.
 
@@ -17,7 +19,7 @@ Download the latest release from the [Releases](https://github.com/estmdll/berry
 - **Cleanup session undo:** Recycled cleanups are tracked as a session, so undo can restore the whole run from the Recycle Bin instead of one screen at a time (sessions stay in memory while the app is open; permanent deletes cannot be undone).
 - **Wait before leftover scans:** After launching a program's uninstaller, berryclean waits for it to finish before hunting for leftovers. You can cancel the wait at any time if an installer hangs or stays open.
 - **Scheduled task backups:** Before removing leftover scheduled tasks, berryclean exports their task XML so leftover undo can recreate them along with Recycle Bin files & registry backups.
-- **New boba mascot:** Replaced the old sleeping cup (no more Zzz) with a new theme-matched boba across the empty state, titlebar pill & tip card. When idle it wanders around bored, looks at you with little hearts, then hops over next to Scan Drive with popping stars while the tapioca pearls shift inside the cup.
+- **New boba mascot:** Replaced the old boring looking simple notverycute sleeping cup (no more Zzz) with a new superverycute theme-matched boba across the empty state, titlebar pill & tip card. When idle it wanders around bored, looks at you with little hearts, then hops over next to Scan Drive with popping stars while the tapioca pearls shift inside the cup. **Don't make her wait too long, or she'll be taking control of your PC!**
 
 ## Cleaning
 
