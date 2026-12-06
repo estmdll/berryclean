@@ -1,4 +1,5 @@
 # berryclean
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/b65e3bcc-1023-44c4-881b-767999227950" />
 
 berryclean is a Windows 10 & 11 app for cleaning temp files & caches, uninstalling programs, & checking startup entries & Explorer shell extensions. It also looks for leftovers left behind by uninstallers.
 
