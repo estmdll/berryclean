@@ -6,7 +6,7 @@ I built berryclean because I wanted to know exactly what a cleaner was removing 
 
 No account, subscription or usage tracking.
 
-**[Download berryclean](https://github.com/estmdll/berryclean/releases/latest)** · [Release notes](https://github.com/estmdll/berryclean/releases) · [Report an issue](https://github.com/estmdll/berryclean/issues)
+**[Download berryclean](https://github.com/estmdll/berryclean/releases/latest)** · [Website](https://berryclean.github.io/) · [Release notes](https://github.com/estmdll/berryclean/releases) · [Report an issue](https://github.com/estmdll/berryclean/issues)
 
 <img width="1344" height="1032" alt="berryclean home screen showing Brown Sugar dark mode & Milk Tea light mode" src="https://github.com/user-attachments/assets/71f9f784-147b-440f-836d-b97cb2401587" />
 
