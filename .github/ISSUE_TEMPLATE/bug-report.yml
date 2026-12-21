@@ -10,7 +10,7 @@ body:
     id: version
     attributes:
       label: berryclean version
-      placeholder: e.g. 0.1.5 portable
+      placeholder: e.g. 0.5.1 portable
     validations:
       required: true
   - type: input
