@@ -74,4 +74,4 @@ Issues are public. Remove personal information from screenshots, paths & logs be
 
 ## License
 
-Copyright © 2026 Beepu. All rights reserved. See [LICENSE](LICENSE) & [NOTICE](NOTICE).
+Copyright © 2026 Est. All rights reserved. See [LICENSE](LICENSE) & [NOTICE](NOTICE).
