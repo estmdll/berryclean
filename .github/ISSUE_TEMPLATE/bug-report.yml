@@ -1,0 +1,47 @@
+name: Report a bug
+description: Tell me what went wrong in berryclean.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Remove names, email addresses, private file paths & account details before posting. Don’t repeat a cleanup or uninstall just to reproduce a bug.
+  - type: input
+    id: version
+    attributes:
+      label: berryclean version
+      placeholder: e.g. 0.1.5 portable
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Run `winver` & type the Windows version. Please don’t upload the full window.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What steps led to the problem?
+      description: Which screen were you on? What did you select?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include any error message, with personal details removed.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots (optional)
+      description: Crop or hide private details first.

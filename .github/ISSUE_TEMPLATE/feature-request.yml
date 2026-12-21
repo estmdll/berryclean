@@ -1,0 +1,24 @@
+name: Suggest a feature
+description: Describe a task you’d like berryclean to help with.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Please leave out personal details, private paths & sensitive screenshots.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: What gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: How would you like berryclean to help?
+    validations:
+      required: true
+  - type: textarea
+    id: alternative
+    attributes:
+      label: Current workaround (optional)

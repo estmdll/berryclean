@@ -1,67 +1,76 @@
 # berryclean
 
-A free Windows 10 & 11 toolkit for cleaning up files, managing apps & fine-tuning your PC.
+A free Windows 10 & 11 utility for reviewing files before cleanup, uninstalling apps & managing startup.
 
-I built berryclean because I wanted to know exactly what a cleaner was removing before letting it touch my files. You can review the results, decide what stays & undo supported changes if you change your mind.
+I built berryclean because I wanted to see what a cleaner would remove before letting it touch my files. You decide what stays. No account, subscription or usage tracking.
 
-No account, subscription or usage tracking.
+**[Download 0.1.5](https://github.com/estmdll/berryclean/releases/latest)** · [Website](https://berryclean.github.io/) · [Release notes](https://github.com/estmdll/berryclean/releases) · [Report an issue](https://github.com/estmdll/berryclean/issues/new/choose)
 
-**[Download berryclean](https://github.com/estmdll/berryclean/releases/latest)** · [Website](https://berryclean.github.io/) · [Release notes](https://github.com/estmdll/berryclean/releases) · [Report an issue](https://github.com/estmdll/berryclean/issues)
+## Download for Windows 10 & 11 (x64)
 
-<img width="1344" height="1032" alt="berryclean home screen showing Brown Sugar dark mode & Milk Tea light mode" src="https://github.com/user-attachments/assets/71f9f784-147b-440f-836d-b97cb2401587" />
+Choose one file from the [0.1.5 release](https://github.com/estmdll/berryclean/releases/tag/v0.1.5):
 
-<p align="center">
-  <i>Brown Sugar (dark) & Milk Tea (light), with four accent flavors: Berry, Matcha, Taro & Mango.</i>
-</p>
-
-## Download
-
-Grab the latest version from [GitHub Releases](https://github.com/estmdll/berryclean/releases/latest).
-
-| Download | Which one should I get? |
+| File | How to use it |
 | :--- | :--- |
-| `berryclean-setup.exe` | The installer. Recommended for most people. |
-| `berryclean.exe` | The portable version. Run it without installing. |
+| `berryclean-setup.exe` | Run the installer & follow the prompts. |
+| `berryclean.exe` | Save the portable app in a folder of your choice & run it without installing. |
 
 > [!NOTE]
-> berryclean is currently unsigned, so Windows may show a SmartScreen or unknown-publisher warning. The latest release includes `SHA256SUMS.txt` for checking your download. A matching hash is not a code signature.
+> Both files are unsigned. Windows may show a SmartScreen or unknown-publisher warning. A matching checksum confirms the file matches the release, not who published it.
 
-## What it does
+<details>
+<summary>Check a download before running it</summary>
 
-- **Clean up files** — Review temporary files, browser & app caches, Windows logs, update leftovers & crash reports before removing anything.
+Download `SHA256SUMS.txt` from the same release. Open PowerShell in your download folder & run the line for your file:
 
-- **Find what's taking up space** — Explore your drives, find duplicates & large files, or use Space planner to work toward a free-space target.
+```powershell
+Get-FileHash .\berryclean-setup.exe -Algorithm SHA256
+Get-FileHash .\berryclean.exe -Algorithm SHA256
+```
 
-- **Manage apps** — Uninstall desktop & Microsoft Store apps, check risk tags, find leftovers & review available updates through WinGet.
+Compare the result with the entry for that filename in `SHA256SUMS.txt`. If they differ, don’t run the file.
 
-- **Manage startup & Explorer** — See what starts with Windows, review scheduled tasks & choose what appears in your right-click menu.
+</details>
 
-- **Adjust Windows** — Browse desktop, performance, privacy & service settings, with DNS & PATH tools included.
+## What you can do in 0.1.5
 
-- **Game boost** — Lower the priority of background apps while you play, leave chat & voice apps alone, or configure CPU cores for individual games.
-
-- **Check your PC** — Review drive health, battery health, boot events & performance snapshots. Optionally monitor RAM & disk space.
+- **Clean up files.** Review temporary files, browser caches & Windows logs before deleting anything. Find large files & duplicates.
+- **Uninstall apps.** Remove desktop or Microsoft Store apps, then review what they left behind.
+- **Manage startup.** Choose what opens when you sign in & review scheduled tasks.
+- **Adjust Windows.** Review privacy settings, services & the right-click menu.
+- **Game boost.** Lower background app priority while you play or choose CPU cores for a game.
+- **Check PC health.** Review drive health, battery health & recent startup events.
 
 ## Before you clean
 
-Scanning doesn't delete anything. Review your results & use **Dry run** to see which files would be removed. Dry run doesn't preview registry-key changes.
+A scan doesn’t delete files. **Dry run** previews file cleanup only. It doesn’t preview uninstalls or Windows settings. Some tasks need administrator access.
 
-Use the Recycle Bin or Quarantine where available if you might want files back. You can also check **History & undo** for supported recovery options.
+Use the Recycle Bin where available. Run history can restore files that are still in the bin. Restoring leftovers won’t reinstall an app.
 
 > [!IMPORTANT]
-> Permanent deletion, purges, uninstalls & system servicing can't be undone through berryclean. A restore point isn't a file backup. Back up anything important first.
+> Back up important files first. Permanent deletion, purges, uninstalls & system servicing can’t be undone through berryclean. A restore point isn’t a file backup.
 
-Some tasks require administrator access. Scheduled scans don't delete files.
+berryclean isn’t an antivirus. It doesn’t scan for malware or guarantee a specific amount of free space or extra FPS.
 
-## What it doesn't do
+## Coming in 0.5.1
 
-berryclean isn't an antivirus & doesn't scan for malware. It won't fix every Windows issue, & I won't promise a particular amount of free space or extra FPS.
+The café interface shown below, Space planner, Clean less, Cache Replay & the offline Toolbox are **not in the 0.1.5 download**. [Explore the preview](https://berryclean.github.io/#tour).
+
+<img width="1344" height="1032" alt="berryclean 0.5.1 preview showing Brown Sugar dark mode & Milk Tea light mode" src="https://github.com/user-attachments/assets/71f9f784-147b-440f-836d-b97cb2401587" />
+
+<p align="center">
+  <i>0.5.1 preview · Brown Sugar (dark) & Milk Tea (light), with four accent flavors: Berry, Matcha, Taro & Mango.</i>
+</p>
+
+## Is berryclean open source?
+
+berryclean is free to use, but its application source code is currently private. This repository hosts official downloads, release notes & issue reports.
 
 ## Feedback
 
-Found a bug or have an idea for berryclean? [Open an issue](https://github.com/estmdll/berryclean/issues).
+[Report a bug](https://github.com/estmdll/berryclean/issues/new?template=bug-report.yml) · [Suggest a feature](https://github.com/estmdll/berryclean/issues/new?template=feature-request.yml)
 
-If you're reporting a bug, include your Windows version, berryclean version & what happened. Please remove personal information from any screenshots or logs.
+Issues are public. Remove personal information from screenshots, paths & logs before posting.
 
 ## License
 
