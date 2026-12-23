@@ -32,6 +32,20 @@ Compare the result with the entry for that filename in `SHA256SUMS.txt`. If they
 
 </details>
 
+<details>
+<summary>Install the portable build with Scoop</summary>
+
+If you already use [Scoop](https://scoop.sh/), add berryclean’s own bucket & install the portable build from PowerShell:
+
+```powershell
+scoop bucket add berryclean https://github.com/estmdll/berryclean.git
+scoop install berryclean/berryclean
+```
+
+Open **berryclean** from the Start menu. The portable build needs the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/). Use `scoop update berryclean` to update this copy.
+
+</details>
+
 ## Your first cleanup
 
 On **Home**, select **Temporary files** & check the drive on the receipt. Choose **Scan files** to see what’s there. A scan doesn’t delete anything.
